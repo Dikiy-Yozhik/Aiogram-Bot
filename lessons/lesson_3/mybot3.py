@@ -35,6 +35,7 @@ async def cmd_start(message: types.Message):
     await message.answer("🎉 Hello! This is my educational bot", reply_markup=keyboard)
 
 @dp.message(Command("info"))
+@dp.message(F.text == "info")
 async def cmd_info(message: types.Message):
     await message.answer("Info")
 
